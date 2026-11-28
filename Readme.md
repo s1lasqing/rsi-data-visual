@@ -1,3 +1,18 @@
+# RSI Data Visual · SkillRet 画布构建
+
+基于 [rsi-flow-visual](https://github.com/ymxiong/rsi-flow-visual) 的 `43b8f53`。供 [rsi-data-platform](https://github.com/s1lasqing/rsi-data-platform) 通过同级路径引用。改动集中在 `package.json` 和 `yarn.lock`，固定了 `deasync` 并更新了 Rollup 的 TypeScript 插件。实验画布沿用上游 `VisualDiagram`。
+
+在 Node.js 24、Yarn 1.22.22 环境下执行：
+
+```powershell
+yarn install --frozen-lockfile
+yarn build:lib
+```
+
+确认生成 `dist/index.js` 后，再到同级的 `rsi-data-platform` 安装依赖。 [完整复现步骤](https://github.com/s1lasqing/rsi-data-spring-boot)
+
+## 上游项目说明
+
 # 本地引用打包产物（dist）
 
 ## 1. 构建本项目
