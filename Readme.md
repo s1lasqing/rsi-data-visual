@@ -11,6 +11,8 @@ yarn build:lib
 
 确认生成 `dist/index.js` 后，再到同级的 `rsi-data-platform` 安装依赖。 [完整复现步骤](https://github.com/s1lasqing/rsi-data-spring-boot)
 
+阶段任务 4（part2）的 SkillRet 页面用 `VisualDiagram` 显示整题检索、按需求补查以及结果节点。画布中的拖动用于调整节点位置，节点执行顺序由后端流程 JSON 的 `routes` 指定。[实验页面仓库](https://github.com/s1lasqing/rsi-data-platform)
+
 ## 上游项目说明
 
 # 本地引用打包产物（dist）
